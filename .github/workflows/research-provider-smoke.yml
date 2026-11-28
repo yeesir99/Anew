@@ -9,6 +9,8 @@ on:
       - 'scripts/smoke_research_providers.py'
       - 'scripts/research_provider_utils.py'
       - 'scripts/collect_theme_evidence.py'
+      - 'scripts/build_valuation_snapshot.py'
+      - 'tests/test_valuation_snapshot.py'
       - 'requirements.txt'
       - '.github/workflows/research-provider-smoke.yml'
 
