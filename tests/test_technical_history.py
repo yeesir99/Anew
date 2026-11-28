@@ -6,6 +6,22 @@ from scripts.build_market_technicals import _extend_qfq_history
 
 
 class QFQSnapshotExtensionTests(unittest.TestCase):
+    def test_checked_in_technical_snapshot_never_claims_validation_below_threshold(self):
+        import json
+        from pathlib import Path
+
+        path = Path(__file__).resolve().parents[1] / "data" / "technical_coverage.json"
+        report = json.loads(path.read_text(encoding="utf-8"))
+        total = report["stocks"]
+        coverage = report["coverage_pct"]
+        meets = bool(total and all(
+            coverage.get(metric, 0) >= report["required_coverage_pct"]
+            for metric in ("ma5", "ma10", "ma20", "ma60", "rsi14",
+                           "macd_dif", "macd_dea", "macd_hist", "volatility20")
+        ))
+        self.assertEqual(report["meets_required_coverage"], meets)
+        self.assertEqual(report["status"], "validated" if meets else "partial")
+
     def setUp(self):
         self.cache = pd.DataFrame([
             {"ts_code": "000001.SZ", "trade_date": "20261120", "close": 10.0, "vol": 100},
