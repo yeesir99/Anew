@@ -1,7 +1,7 @@
 {
   "trade_date": "20261126",
   "stocks": 5579,
-  "status": "validated",
+  "status": "partial",
   "history_sessions": 41,
   "snapshot_history_sessions": 7,
   "coverage": {
@@ -38,9 +38,23 @@
     "cursor_next": 2300,
     "workers": 3,
     "window_days": 170,
-    "history_sessions_median": 116.0,
+    "history_sessions_median": 116,
     "history_sessions_min": 14,
     "history_sessions_max": 120
   },
-  "method": "bulk daily quote archive with backward-adjusted returns; per-symbol bars are fallback only; no missing values fabricated"
+  "method": "bulk daily quote archive with backward-adjusted returns; per-symbol bars are fallback only; no missing values fabricated",
+  "meets_required_coverage": false,
+  "required_coverage_pct": 95,
+  "coverage_pct": {
+    "ma5": 99.96,
+    "ma10": 6.18,
+    "ma20": 6.18,
+    "ma60": 6.18,
+    "rsi14": 6.18,
+    "macd_dif": 6.18,
+    "macd_dea": 6.18,
+    "macd_hist": 6.18,
+    "volatility20": 6.18
+  },
+  "quality_note": "Previous checked-in status was inconsistent with observed metric coverage; MA5 has near-full coverage, but MA10/MA20/MA60/RSI/MACD/volatility cover only about 6.18% of the market. Keep research status partial until a full-universe history backfill is completed."
 }
