@@ -50,6 +50,28 @@ class BroadMarketValuationTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             build_snapshot("20261126", pe, pb)
 
+    def test_missing_latest_provider_metrics_are_null_and_snapshot_is_partial(self):
+        pe, pb = self.frames()
+        pe.loc[0, "middlePETTM"] = float("nan")
+        pb.loc[0, "quantileInAllHistoryMiddlePB"] = float("inf")
+        result = build_snapshot("20261126", pe, pb)
+        self.assertEqual(result["status"], "partial")
+        self.assertIsNone(result["metrics"]["median_pe_ttm"])
+        self.assertIsNone(result["metrics"]["median_pb_quantile_all_history"])
+        self.assertLess(result["coverage_pct"], 100.0)
+
+    def test_latest_incomplete_row_is_not_backfilled_from_older_observation(self):
+        pe, pb = self.frames()
+        older = pe.iloc[0].copy()
+        older["date"] = "20261125"
+        latest = pe.iloc[0].copy()
+        latest["middlePETTM"] = None
+        latest["date"] = "20261126"
+        pe = pd.DataFrame([older, latest])
+        result = build_snapshot("20261126", pe, pb)
+        self.assertEqual(result["status"], "partial")
+        self.assertIsNone(result["metrics"]["median_pe_ttm"])
+
 
 if __name__ == "__main__":
     unittest.main()
