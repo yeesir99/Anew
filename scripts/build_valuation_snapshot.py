@@ -71,10 +71,12 @@ def _latest_record(frame, required_fields, target_day):
     if work.empty:
         raise ValueError("valuation provider has no observations on or before market trade date")
     row = work.iloc[-1]
+    # Preserve the provider's latest observation as-is. Missing/non-finite
+    # metrics are represented as null and lower coverage; never backfill them
+    # from an older row or synthesize values merely to satisfy the contract.
     values = {key: _finite(row[field]) for key, field in required_fields.items()}
-    if any(value is None for value in values.values()):
-        raise ValueError("latest valuation observation contains missing/non-finite required metrics")
-    quantiles = [value for key, value in values.items() if "quantile" in key]
+    quantiles = [value for key, value in values.items()
+                 if "quantile" in key and value is not None]
     if any(value < 0 or value > 1 for value in quantiles):
         raise ValueError("provider historical quantiles must be in [0, 1]")
     return str(row["_day"]), values
