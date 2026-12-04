@@ -1,6 +1,6 @@
 {
-  "trade_date": "2026-12-03",
-  "checked_at": "2026-12-03T21:52:35+08:00",
+  "trade_date": "2026-12-04",
+  "checked_at": "2026-12-05T03:59:15+08:00",
   "sources": [
     {
       "source": "modi-hu/stock-data sector_daily_quotes",
@@ -29,13 +29,14 @@
     },
     {
       "source": "etf_shares_sse",
-      "status": "failed",
-      "detail": "\"None of [Index(['序号', '基金代码', '基金简称', 'ETF类型', '统计日期', '基金份额'], dtype='object')] are in the [columns]\"; direct retry: SSE direct endpoint retries exhausted: SSE response has no result rows"
+      "status": "success",
+      "records": 941,
+      "detail": "上交所官方指定交易日份额快照"
     },
     {
       "source": "etf_shares_szse",
       "status": "success",
-      "records": 84139,
+      "records": 85021,
       "detail": "SZSE official ETF daily share history; 60-day chunks; failed_ranges=[]"
     },
     {
