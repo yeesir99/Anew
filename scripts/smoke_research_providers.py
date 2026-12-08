@@ -195,7 +195,7 @@ def validate_ths_theme_concept(ak, theme_name, as_of=None, max_ipo_checks=None, 
             try:
                 if baidu_tags is None or baidu_meta is None:
                     raise RuntimeError("Baidu concept-tag batch unavailable in this validation call")
-                normalize = lambda value: re.sub(r"[\\s·（）()ⅢⅣ]", "", str(value or "")).lower()
+                normalize = lambda value: re.sub(r"[\s·（）()ⅢⅣ]", "", str(value or "")).lower()
                 matched = []
                 for raw_code, concepts in baidu_tags.items():
                     if any(normalize(item.get("name")) == normalize(theme_name)
