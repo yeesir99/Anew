@@ -128,6 +128,39 @@ class ResearchProviderSmokeContractTests(unittest.TestCase):
         self.assertIn("THS", result["fallback_detail"])
         self.assertIn("403", result["fallback_detail"])
 
+    def test_baidu_exact_tag_fallback_is_partial_candidate_not_official_membership(self):
+        class BlockedAk:
+            def stock_board_concept_name_ths(self):
+                raise RuntimeError("403 Forbidden")
+
+        class FakeResponse:
+            def raise_for_status(self):
+                return None
+            def json(self):
+                return {"Result": {
+                    "600000": [{"name": "概念", "list": [
+                        {"name": "烟草", "xcx_query": "code=11062228"}]}],
+                    "000001": [{"name": "概念", "list": [
+                        {"name": "其他", "xcx_query": "code=1"}]}],
+                }}
+
+        from scripts.smoke_research_providers import validate_ths_theme_concept
+        tags = {
+            "600000": [{"name": "烟草", "concept_code": "11062228"}],
+            "000001": [{"name": "其他", "concept_code": "1"}],
+        }
+        meta = {"source_url": "https://finance.pae.baidu.com/", "status": "success"}
+        result = validate_ths_theme_concept(
+            BlockedAk(), "烟草", date(2026, 11, 26),
+            http_get=lambda *args, **kwargs: FakeResponse(),
+            baidu_tags=tags, baidu_meta=meta,
+        )
+        self.assertEqual(result["provider"], "Baidu Stock Market")
+        self.assertEqual(result["status"], "partial")
+        self.assertEqual(result["candidate_count"], 1)
+        self.assertIn("not an official constituent roster", result["member_page_scope"])
+        self.assertIn("candidate evidence only", result["fallback_detail"])
+
     def test_star_theme_smoke_can_bound_ipo_lookups_and_report_untested(self):
         class FakeAk:
             calls = 0
