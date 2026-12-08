@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "product": "A-Share Alpha Radar",
-  "trade_date": "2026-12-07",
-  "generated_at": "2026-12-08T00:48:34+00:00",
+  "trade_date": "2026-12-08",
+  "generated_at": "2026-12-08T22:40:37+00:00",
   "data_status": "validated",
   "freshness": {
     "calendar_age_days": 1,
@@ -10,566 +10,566 @@
     "max_allowed_weekday_gap": 2
   },
   "coverage": {
-    "valid_stock_count": 5579,
-    "up": 1556,
-    "down": 3886,
-    "unchanged": 137
+    "valid_stock_count": 5581,
+    "up": 5234,
+    "down": 312,
+    "unchanged": 35
   },
   "market_breadth": {
-    "up": 1556,
-    "down": 3886,
-    "flat": 137,
-    "total": 5579,
-    "advance_ratio_pct": 27.89,
-    "decline_ratio_pct": 69.65,
-    "median_change_pct": -1.604,
-    "aggregate_turnover_cny": 1584804574409.0,
-    "advance_decline_ratio": 0.4
+    "up": 5234,
+    "down": 312,
+    "flat": 35,
+    "total": 5581,
+    "advance_ratio_pct": 93.78,
+    "decline_ratio_pct": 5.59,
+    "median_change_pct": 3.411,
+    "aggregate_turnover_cny": 1568144111058.0,
+    "advance_decline_ratio": 16.776
   },
   "leaders": [
     {
-      "symbol": "301311",
-      "name": "昆船智能",
-      "change_pct": 20.024,
-      "amount_cny": 434914668.0,
-      "close_cny": 20.2,
-      "turnover_rate": 9.2482,
+      "symbol": "301661",
+      "name": "N猎奇",
+      "change_pct": 372.675,
+      "amount_cny": 3554304550.0,
+      "close_cny": 461.0,
+      "turnover_rate": 82.4249,
       "volume_ratio": null
     },
     {
-      "symbol": "300741",
-      "name": "华宝股份",
-      "change_pct": 20.012,
-      "amount_cny": 317987040.0,
-      "close_cny": 19.55,
-      "turnover_rate": 2.7354,
+      "symbol": "300809",
+      "name": "华辰装备",
+      "change_pct": 20.011,
+      "amount_cny": 308762638.0,
+      "close_cny": 21.35,
+      "turnover_rate": 10.2689,
       "volume_ratio": null
     },
     {
-      "symbol": "300946",
-      "name": "恒而达",
-      "change_pct": 20.006,
-      "amount_cny": 250867742.0,
-      "close_cny": 38.87,
-      "turnover_rate": 9.1076,
+      "symbol": "300991",
+      "name": "创益通",
+      "change_pct": 20.009,
+      "amount_cny": 208634645.0,
+      "close_cny": 25.37,
+      "turnover_rate": 8.4096,
       "volume_ratio": null
     },
     {
-      "symbol": "300050",
-      "name": "世纪鼎利",
-      "change_pct": 19.959,
-      "amount_cny": 305865941.0,
-      "close_cny": 5.83,
-      "turnover_rate": 10.0641,
+      "symbol": "688787",
+      "name": "海天瑞声",
+      "change_pct": 20.004,
+      "amount_cny": 653539942.0,
+      "close_cny": 111.52,
+      "turnover_rate": 10.5718,
       "volume_ratio": null
     },
     {
-      "symbol": "301061",
-      "name": "匠心家居",
-      "change_pct": 19.059,
-      "amount_cny": 418552299.0,
-      "close_cny": 51.6,
-      "turnover_rate": 4.4262,
+      "symbol": "300696",
+      "name": "爱乐达",
+      "change_pct": 20.0,
+      "amount_cny": 255973036.0,
+      "close_cny": 15.72,
+      "turnover_rate": 6.215,
       "volume_ratio": null
     },
     {
-      "symbol": "688081",
-      "name": "兴图新科",
-      "change_pct": 13.085,
-      "amount_cny": 307869707.0,
-      "close_cny": 28.52,
-      "turnover_rate": 11.8185,
+      "symbol": "688449",
+      "name": "联芸科技",
+      "change_pct": 20.0,
+      "amount_cny": 770834274.0,
+      "close_cny": 42.0,
+      "turnover_rate": 6.6903,
       "volume_ratio": null
     },
     {
-      "symbol": "300686",
-      "name": "智动力",
-      "change_pct": 11.418,
-      "amount_cny": 315909493.0,
-      "close_cny": 15.32,
-      "turnover_rate": 8.06,
+      "symbol": "300695",
+      "name": "兆丰股份",
+      "change_pct": 20.0,
+      "amount_cny": 410244056.0,
+      "close_cny": 68.46,
+      "turnover_rate": 6.1932,
       "volume_ratio": null
     },
     {
-      "symbol": "920016",
-      "name": "中草香料",
-      "change_pct": 11.284,
-      "amount_cny": 71664526.0,
-      "close_cny": 12.13,
-      "turnover_rate": 16.6139,
+      "symbol": "688669",
+      "name": "聚石化学",
+      "change_pct": 19.986,
+      "amount_cny": 264624027.0,
+      "close_cny": 35.18,
+      "turnover_rate": 6.7442,
       "volume_ratio": null
     },
     {
-      "symbol": "300955",
-      "name": "嘉亨家化",
-      "change_pct": 10.363,
-      "amount_cny": 115870629.0,
-      "close_cny": 24.92,
-      "turnover_rate": 4.6257,
+      "symbol": "301226",
+      "name": "祥明智能",
+      "change_pct": 19.984,
+      "amount_cny": 151620772.0,
+      "close_cny": 30.8,
+      "turnover_rate": 4.8539,
       "volume_ratio": null
     },
     {
-      "symbol": "600235",
-      "name": "民丰特纸",
-      "change_pct": 10.097,
-      "amount_cny": 190536575.0,
-      "close_cny": 5.67,
-      "turnover_rate": 9.6966,
-      "volume_ratio": null
-    },
-    {
-      "symbol": "600053",
-      "name": "*ST九鼎",
-      "change_pct": 10.087,
-      "amount_cny": 18461617.0,
-      "close_cny": 6.33,
-      "turnover_rate": 0.6862,
-      "volume_ratio": null
-    },
-    {
-      "symbol": "000536",
-      "name": "华映科技",
-      "change_pct": 10.076,
-      "amount_cny": 1416743036.0,
-      "close_cny": 4.37,
-      "turnover_rate": 11.755,
-      "volume_ratio": null
-    },
-    {
-      "symbol": "000711",
-      "name": "京蓝科技",
-      "change_pct": 10.074,
-      "amount_cny": 317339870.0,
-      "close_cny": 4.48,
-      "turnover_rate": 3.0406,
-      "volume_ratio": null
-    },
-    {
-      "symbol": "002172",
-      "name": "澳洋健康",
-      "change_pct": 10.069,
-      "amount_cny": 472196091.0,
-      "close_cny": 4.81,
-      "turnover_rate": 13.2421,
-      "volume_ratio": null
-    },
-    {
-      "symbol": "600059",
-      "name": "古越龙山",
-      "change_pct": 10.064,
-      "amount_cny": 685099660.0,
-      "close_cny": 8.64,
-      "turnover_rate": 8.9726,
-      "volume_ratio": null
-    },
-    {
-      "symbol": "002713",
-      "name": "东易日盛",
-      "change_pct": 10.055,
-      "amount_cny": 97498413.0,
-      "close_cny": 7.99,
-      "turnover_rate": 2.3805,
-      "volume_ratio": null
-    },
-    {
-      "symbol": "000721",
-      "name": "西安饮食",
-      "change_pct": 10.053,
-      "amount_cny": 195869239.0,
-      "close_cny": 6.24,
-      "turnover_rate": 6.2517,
-      "volume_ratio": null
-    },
-    {
-      "symbol": "002372",
-      "name": "伟星新材",
-      "change_pct": 10.051,
-      "amount_cny": 271661374.0,
-      "close_cny": 8.65,
-      "turnover_rate": 2.2043,
-      "volume_ratio": null
-    },
-    {
-      "symbol": "603708",
-      "name": "家家悦",
-      "change_pct": 10.05,
-      "amount_cny": 469545601.0,
-      "close_cny": 11.06,
-      "turnover_rate": 7.1384,
-      "volume_ratio": null
-    },
-    {
-      "symbol": "002195",
-      "name": "岩山科技",
-      "change_pct": 10.039,
-      "amount_cny": 648232189.0,
-      "close_cny": 5.7,
-      "turnover_rate": 2.0535,
-      "volume_ratio": null
-    }
-  ],
-  "laggards": [
-    {
-      "symbol": "688845",
-      "name": "C傲拓",
-      "change_pct": -21.555,
-      "amount_cny": 811097657.0,
-      "close_cny": 55.5,
-      "turnover_rate": 46.8274,
-      "volume_ratio": null
-    },
-    {
-      "symbol": "688059",
-      "name": "华锐精密",
-      "change_pct": -20.0,
-      "amount_cny": 680157307.0,
-      "close_cny": 72.44,
-      "turnover_rate": 6.9069,
-      "volume_ratio": null
-    },
-    {
-      "symbol": "301209",
-      "name": "联合化学",
-      "change_pct": -19.299,
-      "amount_cny": 906455110.0,
-      "close_cny": 48.59,
-      "turnover_rate": 13.0132,
-      "volume_ratio": null
-    },
-    {
-      "symbol": "688502",
-      "name": "茂莱光学",
-      "change_pct": -18.961,
-      "amount_cny": 2147070752.0,
-      "close_cny": 453.0,
-      "turnover_rate": 8.3973,
-      "volume_ratio": null
-    },
-    {
-      "symbol": "688027",
-      "name": "国盾量子",
-      "change_pct": -17.061,
-      "amount_cny": 2645893909.0,
-      "close_cny": 361.2,
-      "turnover_rate": 8.5829,
-      "volume_ratio": 1.0993
-    },
-    {
-      "symbol": "688371",
-      "name": "菲沃泰",
-      "change_pct": -16.781,
-      "amount_cny": 376791350.0,
-      "close_cny": 19.39,
-      "turnover_rate": 5.4432,
-      "volume_ratio": null
-    },
-    {
-      "symbol": "688828",
-      "name": "国仪公司",
-      "change_pct": -16.223,
-      "amount_cny": 387812223.0,
-      "close_cny": 63.26,
-      "turnover_rate": 22.186,
-      "volume_ratio": null
-    },
-    {
-      "symbol": "300530",
-      "name": "领湃科技",
-      "change_pct": -15.524,
-      "amount_cny": 293538589.0,
-      "close_cny": 19.1,
-      "turnover_rate": 8.585,
-      "volume_ratio": null
-    },
-    {
-      "symbol": "300310",
-      "name": "宜通世纪",
-      "change_pct": -15.339,
-      "amount_cny": 583669271.0,
-      "close_cny": 4.25,
-      "turnover_rate": 17.0368,
-      "volume_ratio": null
-    },
-    {
-      "symbol": "920693",
-      "name": "阿为特",
-      "change_pct": -15.289,
-      "amount_cny": 63363223.0,
-      "close_cny": 20.5,
-      "turnover_rate": 7.8766,
-      "volume_ratio": null
-    },
-    {
-      "symbol": "300044",
-      "name": "*ST赛为",
-      "change_pct": -15.244,
-      "amount_cny": 230707675.0,
-      "close_cny": 1.39,
-      "turnover_rate": 22.1976,
-      "volume_ratio": null
-    },
-    {
-      "symbol": "301421",
-      "name": "波长光电",
-      "change_pct": -14.947,
-      "amount_cny": 1095941169.0,
-      "close_cny": 85.87,
-      "turnover_rate": 20.0664,
-      "volume_ratio": null
-    },
-    {
-      "symbol": "300663",
-      "name": "ST科蓝",
-      "change_pct": -13.962,
-      "amount_cny": 393443208.0,
-      "close_cny": 4.56,
-      "turnover_rate": 17.2642,
-      "volume_ratio": null
-    },
-    {
-      "symbol": "920640",
-      "name": "富士达",
-      "change_pct": -13.571,
-      "amount_cny": 298231104.0,
-      "close_cny": 22.1,
-      "turnover_rate": 7.0358,
-      "volume_ratio": null
-    },
-    {
-      "symbol": "688337",
-      "name": "普源精电",
-      "change_pct": -13.512,
-      "amount_cny": 317382255.0,
-      "close_cny": 33.86,
-      "turnover_rate": 4.8111,
-      "volume_ratio": null
-    },
-    {
-      "symbol": "688826",
-      "name": "频准激光",
-      "change_pct": -13.272,
-      "amount_cny": 1107816394.0,
-      "close_cny": 562.0,
-      "turnover_rate": 24.4004,
-      "volume_ratio": null
-    },
-    {
-      "symbol": "300599",
-      "name": "雄塑科技",
-      "change_pct": -12.995,
-      "amount_cny": 165107103.0,
-      "close_cny": 10.11,
-      "turnover_rate": 4.9244,
+      "symbol": "301062",
+      "name": "上海艾录",
+      "change_pct": 19.966,
+      "amount_cny": 238299135.0,
+      "close_cny": 7.03,
+      "turnover_rate": 13.1064,
       "volume_ratio": null
     },
     {
       "symbol": "688613",
       "name": "奥精医疗",
-      "change_pct": -12.874,
-      "amount_cny": 95545881.0,
-      "close_cny": 5.82,
-      "turnover_rate": 11.5857,
+      "change_pct": 19.931,
+      "amount_cny": 135004179.0,
+      "close_cny": 6.98,
+      "turnover_rate": 15.1623,
       "volume_ratio": null
     },
     {
-      "symbol": "301392",
-      "name": "汇成真空",
-      "change_pct": -12.836,
-      "amount_cny": 822549111.0,
-      "close_cny": 122.77,
-      "turnover_rate": 15.5662,
+      "symbol": "688286",
+      "name": "敏芯股份",
+      "change_pct": 18.39,
+      "amount_cny": 812150045.0,
+      "close_cny": 58.84,
+      "turnover_rate": 18.5102,
       "volume_ratio": null
     },
     {
-      "symbol": "920690",
-      "name": "捷众科技",
-      "change_pct": -12.714,
-      "amount_cny": 101859918.0,
-      "close_cny": 18.33,
-      "turnover_rate": 9.3967,
+      "symbol": "688290",
+      "name": "景业智能",
+      "change_pct": 18.381,
+      "amount_cny": 216789458.0,
+      "close_cny": 51.78,
+      "turnover_rate": 4.3439,
       "volume_ratio": null
+    },
+    {
+      "symbol": "688510",
+      "name": "航亚科技",
+      "change_pct": 17.328,
+      "amount_cny": 245909086.0,
+      "close_cny": 18.62,
+      "turnover_rate": 5.299,
+      "volume_ratio": null
+    },
+    {
+      "symbol": "300749",
+      "name": "顶固集创",
+      "change_pct": 16.667,
+      "amount_cny": 242922331.0,
+      "close_cny": 21.0,
+      "turnover_rate": 8.7439,
+      "volume_ratio": null
+    },
+    {
+      "symbol": "688636",
+      "name": "智明达",
+      "change_pct": 16.187,
+      "amount_cny": 947224966.0,
+      "close_cny": 26.63,
+      "turnover_rate": 21.3203,
+      "volume_ratio": null
+    },
+    {
+      "symbol": "920396",
+      "name": "常辅股份",
+      "change_pct": 15.741,
+      "amount_cny": 105842192.0,
+      "close_cny": 17.5,
+      "turnover_rate": 12.3443,
+      "volume_ratio": null
+    },
+    {
+      "symbol": "688456",
+      "name": "有研粉材",
+      "change_pct": 15.358,
+      "amount_cny": 984235764.0,
+      "close_cny": 60.39,
+      "turnover_rate": 16.5695,
+      "volume_ratio": null
+    },
+    {
+      "symbol": "300963",
+      "name": "中洲特材",
+      "change_pct": 15.189,
+      "amount_cny": 557006901.0,
+      "close_cny": 11.3,
+      "turnover_rate": 15.1697,
+      "volume_ratio": null
+    },
+    {
+      "symbol": "688071",
+      "name": "华依科技",
+      "change_pct": 14.728,
+      "amount_cny": 523196642.0,
+      "close_cny": 35.6,
+      "turnover_rate": 17.8675,
+      "volume_ratio": null
+    }
+  ],
+  "laggards": [
+    {
+      "symbol": "920023",
+      "name": "*ST田野",
+      "change_pct": -30.0,
+      "amount_cny": 1866254.0,
+      "close_cny": 0.7,
+      "turnover_rate": 0.9918,
+      "volume_ratio": null
+    },
+    {
+      "symbol": "300338",
+      "name": "*ST开元",
+      "change_pct": -20.0,
+      "amount_cny": 14219452.0,
+      "close_cny": 1.24,
+      "turnover_rate": 3.2769,
+      "volume_ratio": null
+    },
+    {
+      "symbol": "000826",
+      "name": "*ST启环",
+      "change_pct": -10.606,
+      "amount_cny": 90252940.0,
+      "close_cny": 0.59,
+      "turnover_rate": 10.4246,
+      "volume_ratio": null
+    },
+    {
+      "symbol": "600180",
+      "name": "*ST瑞茂",
+      "change_pct": -10.417,
+      "amount_cny": 31673785.0,
+      "close_cny": 0.86,
+      "turnover_rate": 3.2777,
+      "volume_ratio": null
+    },
+    {
+      "symbol": "000409",
+      "name": "云鼎科技",
+      "change_pct": -10.019,
+      "amount_cny": 261386626.0,
+      "close_cny": 9.7,
+      "turnover_rate": 4.5357,
+      "volume_ratio": null
+    },
+    {
+      "symbol": "002036",
+      "name": "联创电子",
+      "change_pct": -10.018,
+      "amount_cny": 117789360.0,
+      "close_cny": 4.94,
+      "turnover_rate": 2.2591,
+      "volume_ratio": null
+    },
+    {
+      "symbol": "002065",
+      "name": "东华软件",
+      "change_pct": -10.013,
+      "amount_cny": 1435721078.0,
+      "close_cny": 7.19,
+      "turnover_rate": 6.7445,
+      "volume_ratio": null
+    },
+    {
+      "symbol": "600198",
+      "name": "大唐电信",
+      "change_pct": -9.952,
+      "amount_cny": 241054188.0,
+      "close_cny": 7.51,
+      "turnover_rate": 2.4446,
+      "volume_ratio": null
+    },
+    {
+      "symbol": "600537",
+      "name": "*ST亿晶",
+      "change_pct": -9.91,
+      "amount_cny": 49565773.0,
+      "close_cny": 1.0,
+      "turnover_rate": 4.1745,
+      "volume_ratio": null
+    },
+    {
+      "symbol": "605117",
+      "name": "德业股份",
+      "change_pct": -9.815,
+      "amount_cny": 2012649828.0,
+      "close_cny": 68.09,
+      "turnover_rate": 2.2689,
+      "volume_ratio": null
+    },
+    {
+      "symbol": "603359",
+      "name": "*ST东珠",
+      "change_pct": -9.639,
+      "amount_cny": 20160343.0,
+      "close_cny": 0.75,
+      "turnover_rate": 6.0177,
+      "volume_ratio": null
+    },
+    {
+      "symbol": "002774",
+      "name": "快意电梯",
+      "change_pct": -9.487,
+      "amount_cny": 284719142.0,
+      "close_cny": 13.93,
+      "turnover_rate": 7.247,
+      "volume_ratio": null
+    },
+    {
+      "symbol": "603030",
+      "name": "全筑股份",
+      "change_pct": -9.187,
+      "amount_cny": 829316430.0,
+      "close_cny": 2.57,
+      "turnover_rate": 24.0417,
+      "volume_ratio": null
+    },
+    {
+      "symbol": "002028",
+      "name": "思源电气",
+      "change_pct": -8.837,
+      "amount_cny": 2603880635.0,
+      "close_cny": 101.0,
+      "turnover_rate": 4.1157,
+      "volume_ratio": 2.0302
+    },
+    {
+      "symbol": "000066",
+      "name": "中国长城",
+      "change_pct": -8.729,
+      "amount_cny": 5700128478.0,
+      "close_cny": 13.28,
+      "turnover_rate": 13.2978,
+      "volume_ratio": 1.4174
+    },
+    {
+      "symbol": "002642",
+      "name": "荣联科技",
+      "change_pct": -8.55,
+      "amount_cny": 2768377362.0,
+      "close_cny": 12.3,
+      "turnover_rate": 33.9286,
+      "volume_ratio": 1.2584
+    },
+    {
+      "symbol": "002246",
+      "name": "北化股份",
+      "change_pct": -8.495,
+      "amount_cny": 1475197306.0,
+      "close_cny": 20.25,
+      "turnover_rate": 13.3173,
+      "volume_ratio": null
+    },
+    {
+      "symbol": "300572",
+      "name": "安车检测",
+      "change_pct": -8.447,
+      "amount_cny": 379798791.0,
+      "close_cny": 20.16,
+      "turnover_rate": 8.459,
+      "volume_ratio": null
+    },
+    {
+      "symbol": "002104",
+      "name": "恒宝股份",
+      "change_pct": -8.171,
+      "amount_cny": 1138968642.0,
+      "close_cny": 9.89,
+      "turnover_rate": 19.048,
+      "volume_ratio": null
+    },
+    {
+      "symbol": "000034",
+      "name": "神州数码",
+      "change_pct": -8.02,
+      "amount_cny": 5875168235.0,
+      "close_cny": 26.95,
+      "turnover_rate": 25.7964,
+      "volume_ratio": 1.1539
     }
   ],
   "most_active": [
     {
       "symbol": "300308",
       "name": "中际旭创",
-      "change_pct": -6.909,
-      "amount_cny": 18290568469.0,
-      "close_cny": 409.6,
-      "turnover_rate": 3.9577,
-      "volume_ratio": 1.0529
+      "change_pct": 1.807,
+      "amount_cny": 13746689958.0,
+      "close_cny": 417.0,
+      "turnover_rate": 3.0217,
+      "volume_ratio": 0.8439
     },
     {
       "symbol": "300502",
       "name": "新易盛",
-      "change_pct": -8.076,
-      "amount_cny": 17753449919.0,
-      "close_cny": 180.63,
-      "turnover_rate": 7.6644,
-      "volume_ratio": 1.0604
-    },
-    {
-      "symbol": "600410",
-      "name": "华胜天成",
-      "change_pct": 3.6,
-      "amount_cny": 12650035720.0,
-      "close_cny": 28.49,
-      "turnover_rate": 41.3614,
-      "volume_ratio": 1.0499
-    },
-    {
-      "symbol": "002384",
-      "name": "东山精密",
-      "change_pct": -9.593,
-      "amount_cny": 11267608770.0,
-      "close_cny": 72.85,
-      "turnover_rate": 10.7585,
-      "volume_ratio": 0.9945
-    },
-    {
-      "symbol": "688825",
-      "name": "长鑫科技",
-      "change_pct": -0.763,
-      "amount_cny": 9935613116.0,
-      "close_cny": 39.0,
-      "turnover_rate": 5.7007,
-      "volume_ratio": 0.7727
-    },
-    {
-      "symbol": "688795",
-      "name": "摩尔线程",
-      "change_pct": 4.579,
-      "amount_cny": 9895798723.0,
-      "close_cny": 285.05,
-      "turnover_rate": 15.0189,
-      "volume_ratio": 2.756
-    },
-    {
-      "symbol": "688256",
-      "name": "寒武纪",
-      "change_pct": -0.592,
-      "amount_cny": 9803227516.0,
-      "close_cny": 1005.0,
-      "turnover_rate": 1.5228,
-      "volume_ratio": 0.8053
+      "change_pct": 2.536,
+      "amount_cny": 13076960207.0,
+      "close_cny": 185.21,
+      "turnover_rate": 5.7245,
+      "volume_ratio": 0.8318
     },
     {
       "symbol": "002261",
       "name": "拓维信息",
-      "change_pct": 1.978,
-      "amount_cny": 8906195665.0,
-      "close_cny": 33.0,
-      "turnover_rate": 24.0977,
-      "volume_ratio": 1.0242
+      "change_pct": 7.758,
+      "amount_cny": 11403254993.0,
+      "close_cny": 35.56,
+      "turnover_rate": 29.5539,
+      "volume_ratio": 1.0482
     },
     {
-      "symbol": "603986",
-      "name": "兆易创新",
-      "change_pct": -5.774,
-      "amount_cny": 8567805986.0,
-      "close_cny": 218.5,
-      "turnover_rate": 5.7331,
-      "volume_ratio": 0.8626
+      "symbol": "600410",
+      "name": "华胜天成",
+      "change_pct": 4.493,
+      "amount_cny": 10793039867.0,
+      "close_cny": 29.77,
+      "turnover_rate": 33.9066,
+      "volume_ratio": 0.9068
     },
     {
-      "symbol": "000066",
-      "name": "中国长城",
-      "change_pct": 2.682,
-      "amount_cny": 8549921968.0,
-      "close_cny": 14.55,
-      "turnover_rate": 17.7606,
-      "volume_ratio": 2.4022
+      "symbol": "688825",
+      "name": "长鑫科技",
+      "change_pct": 2.308,
+      "amount_cny": 10085502987.0,
+      "close_cny": 39.9,
+      "turnover_rate": 5.7485,
+      "volume_ratio": 0.8479
+    },
+    {
+      "symbol": "688256",
+      "name": "寒武纪",
+      "change_pct": -0.139,
+      "amount_cny": 9034090340.0,
+      "close_cny": 1003.6,
+      "turnover_rate": 1.4359,
+      "volume_ratio": 0.799
     },
     {
       "symbol": "300750",
       "name": "宁德时代",
-      "change_pct": 0.38,
-      "amount_cny": 8460452913.0,
-      "close_cny": 205.8,
-      "turnover_rate": 0.968,
-      "volume_ratio": 0.8079
-    },
-    {
-      "symbol": "600839",
-      "name": "四川长虹",
-      "change_pct": 7.674,
-      "amount_cny": 8405670477.0,
-      "close_cny": 9.26,
-      "turnover_rate": 19.9765,
-      "volume_ratio": 1.3513
-    },
-    {
-      "symbol": "300394",
-      "name": "天孚通信",
-      "change_pct": -5.806,
-      "amount_cny": 7723397502.0,
-      "close_cny": 132.06,
-      "turnover_rate": 5.2878,
-      "volume_ratio": 0.9994
+      "change_pct": -2.211,
+      "amount_cny": 8734912992.0,
+      "close_cny": 201.25,
+      "turnover_rate": 1.0119,
+      "volume_ratio": 0.8807
     },
     {
       "symbol": "000158",
       "name": "常山北明",
-      "change_pct": -1.943,
-      "amount_cny": 7720193232.0,
-      "close_cny": 23.72,
-      "turnover_rate": 20.5871,
-      "volume_ratio": 1.3922
+      "change_pct": 5.396,
+      "amount_cny": 7938771959.0,
+      "close_cny": 25.0,
+      "turnover_rate": 20.6433,
+      "volume_ratio": 1.1021
     },
     {
-      "symbol": "601138",
-      "name": "工业富联",
-      "change_pct": -7.29,
-      "amount_cny": 7005057406.0,
-      "close_cny": 38.28,
-      "turnover_rate": 0.9075,
-      "volume_ratio": 1.4672
+      "symbol": "002384",
+      "name": "东山精密",
+      "change_pct": 2.924,
+      "amount_cny": 7708355942.0,
+      "close_cny": 74.98,
+      "turnover_rate": 7.543,
+      "volume_ratio": 0.7614
+    },
+    {
+      "symbol": "600839",
+      "name": "四川长虹",
+      "change_pct": 1.296,
+      "amount_cny": 7626990791.0,
+      "close_cny": 9.38,
+      "turnover_rate": 18.4793,
+      "volume_ratio": 1.1823
+    },
+    {
+      "symbol": "300394",
+      "name": "天孚通信",
+      "change_pct": 6.012,
+      "amount_cny": 7133908094.0,
+      "close_cny": 140.0,
+      "turnover_rate": 4.7866,
+      "volume_ratio": 0.9069
+    },
+    {
+      "symbol": "688795",
+      "name": "摩尔线程",
+      "change_pct": 8.206,
+      "amount_cny": 6950436682.0,
+      "close_cny": 308.44,
+      "turnover_rate": 9.5154,
+      "volume_ratio": 1.3857
+    },
+    {
+      "symbol": "688041",
+      "name": "海光信息",
+      "change_pct": 5.948,
+      "amount_cny": 6802110445.0,
+      "close_cny": 204.48,
+      "turnover_rate": 1.4634,
+      "volume_ratio": 1.2758
+    },
+    {
+      "symbol": "688012",
+      "name": "中微公司",
+      "change_pct": -0.364,
+      "amount_cny": 6695959855.0,
+      "close_cny": 271.01,
+      "turnover_rate": 2.6387,
+      "volume_ratio": 1.108
+    },
+    {
+      "symbol": "603986",
+      "name": "兆易创新",
+      "change_pct": 3.286,
+      "amount_cny": 6414092508.0,
+      "close_cny": 225.68,
+      "turnover_rate": 4.3243,
+      "volume_ratio": 0.7433
     },
     {
       "symbol": "600519",
       "name": "贵州茅台",
-      "change_pct": 1.314,
-      "amount_cny": 6585975168.0,
-      "close_cny": 1532.88,
-      "turnover_rate": 0.3458,
-      "volume_ratio": 1.0344
+      "change_pct": -2.015,
+      "amount_cny": 6113999599.0,
+      "close_cny": 1502.0,
+      "turnover_rate": 0.3227,
+      "volume_ratio": 0.957
+    },
+    {
+      "symbol": "601899",
+      "name": "紫金矿业",
+      "change_pct": 2.053,
+      "amount_cny": 5896633110.0,
+      "close_cny": 24.85,
+      "turnover_rate": 1.1555,
+      "volume_ratio": 1.1369
     },
     {
       "symbol": "000034",
       "name": "神州数码",
-      "change_pct": 2.055,
-      "amount_cny": 6401798077.0,
-      "close_cny": 29.3,
-      "turnover_rate": 25.6195,
-      "volume_ratio": 1.2763
+      "change_pct": -8.02,
+      "amount_cny": 5875168235.0,
+      "close_cny": 26.95,
+      "turnover_rate": 25.7964,
+      "volume_ratio": 1.1539
     },
     {
-      "symbol": "002281",
-      "name": "光迅科技",
-      "change_pct": -4.911,
-      "amount_cny": 6393706766.0,
-      "close_cny": 106.5,
-      "turnover_rate": 7.3852,
-      "volume_ratio": 0.8803
+      "symbol": "000066",
+      "name": "中国长城",
+      "change_pct": -8.729,
+      "amount_cny": 5700128478.0,
+      "close_cny": 13.28,
+      "turnover_rate": 13.2978,
+      "volume_ratio": 1.4174
     },
     {
-      "symbol": "688629",
-      "name": "华丰科技",
-      "change_pct": -5.163,
-      "amount_cny": 6269973135.0,
-      "close_cny": 139.6,
-      "turnover_rate": 9.5664,
-      "volume_ratio": 1.022
-    },
-    {
-      "symbol": "688498",
-      "name": "源杰科技",
-      "change_pct": -7.702,
-      "amount_cny": 6224841942.0,
-      "close_cny": 731.0,
-      "turnover_rate": 6.789,
-      "volume_ratio": 0.9788
+      "symbol": "688347",
+      "name": "华虹宏力",
+      "change_pct": 2.289,
+      "amount_cny": 5586774101.0,
+      "close_cny": 213.15,
+      "turnover_rate": 6.5553,
+      "volume_ratio": 1.0056
     }
   ],
   "sources": [

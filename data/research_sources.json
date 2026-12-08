@@ -1,6 +1,6 @@
 {
-  "trade_date": "2026-12-07",
-  "checked_at": "2026-12-08T08:48:35+08:00",
+  "trade_date": "2026-12-08",
+  "checked_at": "2026-12-09T06:40:37+08:00",
   "sources": [
     {
       "source": "modi-hu/stock-data sector_daily_quotes",
@@ -14,8 +14,9 @@
     },
     {
       "source": "sector_flow_今日",
-      "status": "failed",
-      "detail": "Expecting value: line 1 column 1 (char 0)"
+      "status": "success",
+      "records": 496,
+      "detail": "公开市场主力资金估算，不代表机构专属账户"
     },
     {
       "source": "sector_flow_5日",
@@ -38,7 +39,7 @@
     {
       "source": "etf_shares_szse",
       "status": "success",
-      "records": 84436,
+      "records": 85217,
       "detail": "SZSE official ETF daily share history; 60-day chunks; failed_ranges=[]"
     },
     {
