@@ -1,29 +1,34 @@
 {
-  "trade_date": "20261126",
+  "trade_date": "20261207",
   "stocks": 5579,
-  "status": "degraded",
-  "history_sessions": 41,
-  "snapshot_history_sessions": 7,
+  "status": "validated",
+  "history_sessions": 21,
+  "snapshot_history_sessions": 12,
   "coverage": {
     "ma5": 5577,
-    "ma10": 345,
-    "ma20": 345,
-    "ma60": 345,
-    "rsi14": 345,
-    "macd_dif": 345,
-    "macd_dea": 345,
-    "macd_hist": 345,
-    "volatility20": 345
+    "ma10": 5575,
+    "ma20": 346,
+    "ma60": 346,
+    "rsi14": 346,
+    "macd_dif": 346,
+    "macd_dea": 346,
+    "macd_hist": 346,
+    "volatility20": 346
   },
   "bulk_archive": {
     "status": "partial",
     "source": "modi-hu/stock-data monthly/daily_quotes (EastMoney-derived public archive)",
-    "months_downloaded": 4,
+    "months_downloaded": 3,
     "months_requested": 4,
-    "failed_months": [],
-    "records": 227506,
-    "stocks": 5585,
-    "history_sessions": 41,
+    "failed_months": [
+      {
+        "month": "2026-12",
+        "error": "404 Client Error: Not Found for url: https://raw.githubusercontent.com/modi-hu/stock-data/master/monthly/daily_quotes/2026-12.csv"
+      }
+    ],
+    "records": 116716,
+    "stocks": 5583,
+    "history_sessions": 21,
     "latest_archive_trade_date": "20261117",
     "adjustment": "backward-adjusted from daily change_percent, anchored to latest raw close"
   },
@@ -34,15 +39,13 @@
     "cache_hits": 0,
     "universe": 250,
     "universe_total": 5579,
-    "cursor_start": 2050,
-    "cursor_next": 2300,
+    "cursor_start": 3300,
+    "cursor_next": 3550,
     "workers": 3,
     "window_days": 170,
     "history_sessions_median": 116.0,
     "history_sessions_min": 14,
-    "history_sessions_max": 120
+    "history_sessions_max": 127
   },
-  "method": "bulk daily quote archive with backward-adjusted returns; per-symbol bars are fallback only; no missing values fabricated",
-  "last_attempt_at": "2026-11-27T20:19:37+00:00",
-  "last_attempt_error": "technical builder exited abnormally; previous values retained and not relabelled as fresh"
-}\n
+  "method": "bulk daily quote archive with backward-adjusted returns; per-symbol bars are fallback only; no missing values fabricated"
+}
