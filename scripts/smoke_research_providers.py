@@ -163,7 +163,7 @@ def _fetch_em_concept_members(ak, theme_name, http_get=None):
     members, meta = fetch_eastmoney_concept_members(theme_name, get=http_get)
     return pd.DataFrame(members), meta["taxonomy_node_id"], meta["source_url"]
 
-def validate_ths_theme_concept(ak, theme_name, as_of=None, max_ipo_checks=None, http_get=None):
+def validate_ths_theme_concept(ak, theme_name, as_of=None, max_ipo_checks=None, http_get=None, baidu_tags=None, baidu_meta=None):
     provider = "THS"
     fallback_detail = None
     try:
@@ -191,14 +191,34 @@ def validate_ths_theme_concept(ak, theme_name, as_of=None, max_ipo_checks=None, 
             members, board_code, source_url = _fetch_em_concept_members(ak, theme_name, http_get=http_get)
             provider = "EastMoney"
             fallback_detail = f"THS exact taxonomy/constituents unavailable: {type(ths_exc).__name__}: {str(ths_exc)[:180]}"
-        except LookupError as em_exc:
-            return {"theme": theme_name, "status": "partial",
-                    "provider": None,
-                    "detail": f"THS unavailable ({str(ths_exc)[:120]}); {str(em_exc)[:180]}"}
-        except RuntimeError as em_exc:
-            return {"theme": theme_name, "status": "unavailable",
-                    "provider": None,
-                    "detail": f"THS unavailable ({str(ths_exc)[:120]}); EastMoney mirrors unavailable ({str(em_exc)[:180]})"}
+        except (LookupError, RuntimeError) as em_exc:
+            try:
+                if baidu_tags is None or baidu_meta is None:
+                    raise RuntimeError("Baidu concept-tag batch unavailable in this validation call")
+                normalize = lambda value: re.sub(r"[\\s·（）()ⅢⅣ]", "", str(value or "")).lower()
+                matched = []
+                for raw_code, concepts in baidu_tags.items():
+                    if any(normalize(item.get("name")) == normalize(theme_name)
+                           for item in concepts if isinstance(item, dict)):
+                        matched.append(str(raw_code).strip().zfill(6))
+                codes = sorted(set(code for code in matched if len(code) == 6 and code.isdigit()))
+                if not codes:
+                    raise LookupError(f"no exact per-stock Baidu concept tags for {theme_name}")
+                members = pd.DataFrame({"代码": codes})
+                board_code = None
+                source_url = baidu_meta.get("source_url")
+                provider = "Baidu Stock Market"
+                fallback_detail = (
+                    f"THS unavailable ({str(ths_exc)[:90]}); EastMoney unavailable "
+                    f"({str(em_exc)[:90]}); exact Baidu per-stock tags are candidate evidence "
+                    "only, not an official constituent roster"
+                )
+            except Exception as baidu_exc:
+                return {"theme": theme_name, "status": "unavailable",
+                        "provider": None,
+                        "detail": (f"THS unavailable ({str(ths_exc)[:90]}); "
+                                   f"EastMoney unavailable ({str(em_exc)[:90]}); "
+                                   f"Baidu candidate fallback unavailable ({str(baidu_exc)[:120]})" )}
     member_code_col = next((col for col in ("代码", "股票代码", "证券代码", "code")
                             if col in members.columns), None)
     if not member_code_col:
@@ -206,11 +226,14 @@ def validate_ths_theme_concept(ak, theme_name, as_of=None, max_ipo_checks=None, 
     codes = sorted({str(value).strip().zfill(6) for value in members[member_code_col]
                     if str(value).strip() and str(value).strip().lower() != "nan"})
     result = {
-        "theme": theme_name, "status": "success", "provider": provider,
+        "theme": theme_name,
+        "status": "partial" if provider == "Baidu Stock Market" else "success",
+        "provider": provider,
         "board_code": board_code, "source_url": source_url,
         "fallback_detail": fallback_detail,
         "candidate_count": len(codes), "member_count": len(codes),
-        "member_page_scope": "first page smoke only",
+        "member_page_scope": ("exact per-stock Baidu tag candidates; not official constituents"
+                              if provider == "Baidu Stock Market" else "first page smoke only"),
     }
     if theme_name != "科创次新股":
         return result
@@ -425,7 +448,9 @@ def main():
     for theme_name in ("烟草", "工业大麻"):
         try:
             facts = validate_ths_theme_concept(
-                ak, theme_name, market_trade_day, max_ipo_checks=1
+                ak, theme_name, market_trade_day, max_ipo_checks=1,
+                baidu_tags=baidu_tags if "baidu_tags" in locals() else None,
+                baidu_meta=baidu_meta if "baidu_meta" in locals() else None,
             )
             results.append({"period": "ths_eastmoney_theme_" + theme_name,
                             "symbol": theme_name, **facts})
