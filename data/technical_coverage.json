@@ -1,19 +1,19 @@
 {
-  "trade_date": "20261208",
+  "trade_date": "20261209",
   "stocks": 5581,
   "status": "validated",
   "history_sessions": 21,
-  "snapshot_history_sessions": 13,
+  "snapshot_history_sessions": 14,
   "coverage": {
-    "ma5": 5578,
+    "ma5": 5580,
     "ma10": 5578,
-    "ma20": 343,
-    "ma60": 342,
-    "rsi14": 343,
-    "macd_dif": 343,
-    "macd_dea": 343,
-    "macd_hist": 343,
-    "volatility20": 343
+    "ma20": 346,
+    "ma60": 346,
+    "rsi14": 346,
+    "macd_dif": 346,
+    "macd_dea": 346,
+    "macd_hist": 346,
+    "volatility20": 346
   },
   "bulk_archive": {
     "status": "partial",
@@ -39,13 +39,13 @@
     "cache_hits": 0,
     "universe": 250,
     "universe_total": 5581,
-    "cursor_start": 3550,
-    "cursor_next": 3800,
+    "cursor_start": 3800,
+    "cursor_next": 4050,
     "workers": 3,
     "window_days": 170,
     "history_sessions_median": 116.0,
     "history_sessions_min": 14,
-    "history_sessions_max": 128
+    "history_sessions_max": 129
   },
   "method": "bulk daily quote archive with backward-adjusted returns; per-symbol bars are fallback only; no missing values fabricated"
 }
