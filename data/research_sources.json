@@ -1,6 +1,6 @@
 {
   "trade_date": "2026-12-15",
-  "checked_at": "2026-12-15T17:01:50+08:00",
+  "checked_at": "2026-12-16T13:17:10+08:00",
   "sources": [
     {
       "source": "modi-hu/stock-data sector_daily_quotes",
@@ -15,27 +15,28 @@
     {
       "source": "sector_flow_今日",
       "status": "failed",
-      "detail": "Expecting value: line 1 column 1 (char 0)"
+      "detail": "HTTPSConnectionPool(host='push2.eastmoney.com', port=443): Read timed out. (read timeout=10)"
     },
     {
       "source": "sector_flow_5日",
       "status": "failed",
-      "detail": "Expecting value: line 1 column 1 (char 0)"
+      "detail": "HTTPSConnectionPool(host='push2delay.eastmoney.com', port=443): Read timed out. (read timeout=10)"
     },
     {
       "source": "sector_flow_10日",
       "status": "failed",
-      "detail": "Expecting value: line 1 column 1 (char 0)"
+      "detail": "HTTPSConnectionPool(host='push2.eastmoney.com', port=443): Read timed out. (read timeout=10)"
     },
     {
       "source": "etf_shares_sse",
-      "status": "failed",
-      "detail": "\"None of [Index(['序号', '基金代码', '基金简称', 'ETF类型', '统计日期', '基金份额'], dtype='object')] are in the [columns]\"; direct retry: SSE direct endpoint retries exhausted: SSE response has no result rows"
+      "status": "success",
+      "records": 944,
+      "detail": "上交所官方指定交易日份额快照"
     },
     {
       "source": "etf_shares_szse",
       "status": "success",
-      "records": 84912,
+      "records": 85694,
       "detail": "SZSE official ETF daily share history; 60-day chunks; failed_ranges=[]"
     },
     {
