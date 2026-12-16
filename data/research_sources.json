@@ -1,6 +1,6 @@
 {
-  "trade_date": "2026-12-15",
-  "checked_at": "2026-12-16T13:17:10+08:00",
+  "trade_date": "2026-12-16",
+  "checked_at": "2026-12-17T04:32:18+08:00",
   "sources": [
     {
       "source": "modi-hu/stock-data sector_daily_quotes",
@@ -15,17 +15,17 @@
     {
       "source": "sector_flow_今日",
       "status": "failed",
-      "detail": "HTTPSConnectionPool(host='push2.eastmoney.com', port=443): Read timed out. (read timeout=10)"
+      "detail": "Expecting value: line 1 column 1 (char 0)"
     },
     {
       "source": "sector_flow_5日",
       "status": "failed",
-      "detail": "HTTPSConnectionPool(host='push2delay.eastmoney.com', port=443): Read timed out. (read timeout=10)"
+      "detail": "Expecting value: line 1 column 1 (char 0)"
     },
     {
       "source": "sector_flow_10日",
       "status": "failed",
-      "detail": "HTTPSConnectionPool(host='push2.eastmoney.com', port=443): Read timed out. (read timeout=10)"
+      "detail": "Expecting value: line 1 column 1 (char 0)"
     },
     {
       "source": "etf_shares_sse",
@@ -36,7 +36,7 @@
     {
       "source": "etf_shares_szse",
       "status": "success",
-      "records": 85694,
+      "records": 86476,
       "detail": "SZSE official ETF daily share history; 60-day chunks; failed_ranges=[]"
     },
     {
