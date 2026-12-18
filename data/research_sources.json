@@ -1,6 +1,6 @@
 {
-  "trade_date": "2026-12-17",
-  "checked_at": "2026-12-18T01:27:24+08:00",
+  "trade_date": "2026-12-18",
+  "checked_at": "2026-12-19T01:00:55+08:00",
   "sources": [
     {
       "source": "modi-hu/stock-data sector_daily_quotes",
@@ -30,19 +30,21 @@
     {
       "source": "etf_shares_sse",
       "status": "success",
-      "records": 945,
+      "records": 946,
       "detail": "上交所官方指定交易日份额快照"
     },
     {
       "source": "etf_shares_szse",
       "status": "success",
-      "records": 86574,
+      "records": 86670,
       "detail": "SZSE official ETF daily share history; 60-day chunks; failed_ranges=[]"
     },
     {
       "source": "industry_snapshot_ths",
-      "status": "failed",
-      "detail": "HTTPConnectionPool(host='q.10jqka.com.cn', port=80): Read timed out. (read timeout=60)"
+      "status": "success",
+      "records": 90,
+      "provider": "THS",
+      "detail": "EastMoney限流时使用同花顺行业实时榜；独立展示，金额单位已由亿元转换为元"
     }
   ]
 }
