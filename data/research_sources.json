@@ -1,6 +1,6 @@
 {
-  "trade_date": "2026-12-18",
-  "checked_at": "2026-12-19T01:00:55+08:00",
+  "trade_date": "2026-12-21",
+  "checked_at": "2026-12-22T04:32:43+08:00",
   "sources": [
     {
       "source": "modi-hu/stock-data sector_daily_quotes",
@@ -30,13 +30,13 @@
     {
       "source": "etf_shares_sse",
       "status": "success",
-      "records": 946,
+      "records": 948,
       "detail": "上交所官方指定交易日份额快照"
     },
     {
       "source": "etf_shares_szse",
       "status": "success",
-      "records": 86670,
+      "records": 85389,
       "detail": "SZSE official ETF daily share history; 60-day chunks; failed_ranges=[]"
     },
     {
