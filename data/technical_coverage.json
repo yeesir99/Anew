@@ -1,19 +1,19 @@
 {
-  "trade_date": "20261218",
-  "stocks": 5581,
-  "status": "degraded",
+  "trade_date": "20261222",
+  "stocks": 5580,
+  "status": "validated",
   "history_sessions": 21,
-  "snapshot_history_sessions": 20,
+  "snapshot_history_sessions": 22,
   "coverage": {
-    "ma5": 5580,
-    "ma10": 5578,
-    "ma20": 5025,
-    "ma60": 344,
-    "rsi14": 5576,
+    "ma5": 5579,
+    "ma10": 5577,
+    "ma20": 5573,
+    "ma60": 343,
+    "rsi14": 5575,
     "macd_dif": 344,
     "macd_dea": 344,
     "macd_hist": 344,
-    "volatility20": 344
+    "volatility20": 5567
   },
   "bulk_archive": {
     "status": "partial",
@@ -38,16 +38,14 @@
     "failed": 0,
     "cache_hits": 0,
     "universe": 250,
-    "universe_total": 5581,
-    "cursor_start": 5550,
-    "cursor_next": 219,
+    "universe_total": 5580,
+    "cursor_start": 469,
+    "cursor_next": 719,
     "workers": 3,
     "window_days": 170,
     "history_sessions_median": 116.0,
-    "history_sessions_min": 14,
-    "history_sessions_max": 136
+    "history_sessions_min": 29,
+    "history_sessions_max": 138
   },
-  "method": "bulk daily quote archive with backward-adjusted returns; per-symbol bars are fallback only; no missing values fabricated",
-  "last_attempt_at": "2026-12-21T20:32:38+00:00",
-  "last_attempt_error": "technical builder exited abnormally; previous values retained and not relabelled as fresh"
-}\n
+  "method": "bulk daily quote archive with backward-adjusted returns; per-symbol bars are fallback only; no missing values fabricated"
+}
