@@ -1,11 +1,11 @@
 {
-  "trade_date": "2026-12-30",
-  "checked_at": "2026-12-31T02:46:41+08:00",
+  "trade_date": "2026-12-31",
+  "checked_at": "2027-01-01T03:03:21+08:00",
   "sources": [
     {
       "source": "modi-hu/stock-data sector_daily_quotes",
       "status": "success",
-      "detail": "EastMoney-derived third-party archive; latest trade date=2026-11-17; imported rows=64006; sector names mapped=883; unresolved codes=41815. Archive errors: 2026-12: HTTP Error 404: Not Found"
+      "detail": "EastMoney-derived third-party archive; latest trade date=2026-11-17; imported rows=41182; sector names mapped=883; unresolved codes=41815. Archive errors: 2026-12: HTTP Error 404: Not Found | 2027-01: HTTP Error 404: Not Found"
     },
     {
       "source": "industry_snapshot",
@@ -30,14 +30,13 @@
     {
       "source": "etf_shares_sse",
       "status": "success",
-      "records": 956,
+      "records": 955,
       "detail": "上交所官方指定交易日份额快照"
     },
     {
       "source": "etf_shares_szse",
-      "status": "partial",
-      "records": 1071,
-      "detail": "日频历史不可用；仅保留当日份额快照"
+      "status": "failed",
+      "detail": "all SZSE history ranges failed: [{\"start\": \"2026-07-14\", \"end\": \"2026-09-11\", \"error\": \"empty SZSE daily ETF response\"}, {\"start\": \"2026-09-12\", \"end\": \"2026-11-10\", \"error\": \"empty SZSE daily ETF response\"}, {\"start\": \"2026-11-11\", \"end\": \"2026-12-31\", \"error\": \"empty SZSE daily ETF response\"}]; fallback: HTTPSConnectionPool(host='fund.szse.cn', port=443): Max retries exceeded with url: /api/report/ShowReport?SHOWTYPE=xlsx&CATALOGID=1000_lf&TABKEY=tab1&random=0.07610353191740105 (Caused by NewC"
     },
     {
       "source": "industry_snapshot_ths",
