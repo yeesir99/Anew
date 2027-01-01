@@ -3,7 +3,7 @@
   "status": "success",
   "provider": "THS",
   "records": 90,
-  "captured_at": "2027-01-01T03:03:21+08:00",
+  "captured_at": "2027-01-02T03:05:16+08:00",
   "items": [
     {
       "trade_date": "2026-12-31",
@@ -17,7 +17,7 @@
       "leader_name": "众诚科技",
       "leader_change_pct": 29.97,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -31,7 +31,7 @@
       "leader_name": "博睿数据",
       "leader_change_pct": 19.99,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -45,7 +45,7 @@
       "leader_name": "同有科技",
       "leader_change_pct": 19.98,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -59,7 +59,7 @@
       "leader_name": "南凌科技",
       "leader_change_pct": 11.76,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -73,7 +73,7 @@
       "leader_name": "邦彦技术",
       "leader_change_pct": 20.0,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -87,7 +87,7 @@
       "leader_name": "洛阳钼业",
       "leader_change_pct": 10.03,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -101,7 +101,7 @@
       "leader_name": "鑫巨宏",
       "leader_change_pct": 148.82,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -115,7 +115,7 @@
       "leader_name": "药康生物",
       "leader_change_pct": 11.03,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -129,7 +129,7 @@
       "leader_name": "ST易购",
       "leader_change_pct": 7.61,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -143,7 +143,7 @@
       "leader_name": "荣信文化",
       "leader_change_pct": 20.02,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -157,7 +157,7 @@
       "leader_name": "诺唯赞",
       "leader_change_pct": 11.96,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -171,7 +171,7 @@
       "leader_name": "常友科技",
       "leader_change_pct": 20.0,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -185,7 +185,7 @@
       "leader_name": "盛龙股份",
       "leader_change_pct": 9.98,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -199,7 +199,7 @@
       "leader_name": "神州泰岳",
       "leader_change_pct": 4.85,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -213,7 +213,7 @@
       "leader_name": "星源卓镁",
       "leader_change_pct": 14.1,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -227,7 +227,7 @@
       "leader_name": "九联科技",
       "leader_change_pct": 7.05,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -241,7 +241,7 @@
       "leader_name": "中控技术",
       "leader_change_pct": 16.02,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -255,7 +255,7 @@
       "leader_name": "奥飞娱乐",
       "leader_change_pct": 10.0,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -269,7 +269,7 @@
       "leader_name": "超卓航科",
       "leader_change_pct": 6.07,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -283,7 +283,7 @@
       "leader_name": "远航精密",
       "leader_change_pct": 6.75,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -297,7 +297,7 @@
       "leader_name": "国芯科技",
       "leader_change_pct": 19.99,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -311,7 +311,7 @@
       "leader_name": "紫金矿业",
       "leader_change_pct": 8.9,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -325,7 +325,7 @@
       "leader_name": "汽轮科技",
       "leader_change_pct": 7.49,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -339,7 +339,7 @@
       "leader_name": "联域股份",
       "leader_change_pct": 10.0,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -353,7 +353,7 @@
       "leader_name": "科力股份",
       "leader_change_pct": 5.28,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -367,7 +367,7 @@
       "leader_name": "康众科技",
       "leader_change_pct": 20.01,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -381,7 +381,7 @@
       "leader_name": "安邦护卫",
       "leader_change_pct": 9.99,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -395,7 +395,7 @@
       "leader_name": "宇隆科技",
       "leader_change_pct": 330.57,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -409,7 +409,7 @@
       "leader_name": "东华测试",
       "leader_change_pct": 14.76,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -423,7 +423,7 @@
       "leader_name": "汉朔科技",
       "leader_change_pct": 6.18,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -437,7 +437,7 @@
       "leader_name": "石药创新",
       "leader_change_pct": 5.65,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -451,7 +451,7 @@
       "leader_name": "威派格",
       "leader_change_pct": 10.07,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -465,7 +465,7 @@
       "leader_name": "华菱线缆",
       "leader_change_pct": 10.0,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -479,7 +479,7 @@
       "leader_name": "乐凯胶片",
       "leader_change_pct": 9.94,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -493,7 +493,7 @@
       "leader_name": "兆威机电",
       "leader_change_pct": 4.3,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -507,7 +507,7 @@
       "leader_name": "菲沃泰",
       "leader_change_pct": 9.38,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -521,7 +521,7 @@
       "leader_name": "福建金森",
       "leader_change_pct": 6.47,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -535,7 +535,7 @@
       "leader_name": "海伦哲",
       "leader_change_pct": 4.51,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -549,7 +549,7 @@
       "leader_name": "惠而浦",
       "leader_change_pct": 8.54,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -563,7 +563,7 @@
       "leader_name": "宁新新材",
       "leader_change_pct": 4.9,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -577,7 +577,7 @@
       "leader_name": "福莱蒽特",
       "leader_change_pct": 10.02,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -591,7 +591,7 @@
       "leader_name": "本川智能",
       "leader_change_pct": 11.75,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -605,7 +605,7 @@
       "leader_name": "汇隆新材",
       "leader_change_pct": 3.71,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -619,7 +619,7 @@
       "leader_name": "申联生物",
       "leader_change_pct": 11.98,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -633,7 +633,7 @@
       "leader_name": "宝钢包装",
       "leader_change_pct": 5.86,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -647,7 +647,7 @@
       "leader_name": "图南股份",
       "leader_change_pct": 5.05,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -661,7 +661,7 @@
       "leader_name": "皮阿诺",
       "leader_change_pct": 10.02,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -675,7 +675,7 @@
       "leader_name": "华民股份",
       "leader_change_pct": 6.83,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -689,7 +689,7 @@
       "leader_name": "洁雅股份",
       "leader_change_pct": 4.67,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -703,7 +703,7 @@
       "leader_name": "征和工业",
       "leader_change_pct": 10.0,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -717,7 +717,7 @@
       "leader_name": "恒辉安防",
       "leader_change_pct": 12.81,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -731,7 +731,7 @@
       "leader_name": "金春股份",
       "leader_change_pct": 5.34,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -745,7 +745,7 @@
       "leader_name": "藏格矿业",
       "leader_change_pct": 10.0,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -759,7 +759,7 @@
       "leader_name": "勘设股份",
       "leader_change_pct": 9.94,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -773,7 +773,7 @@
       "leader_name": "科达利",
       "leader_change_pct": 8.75,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -787,7 +787,7 @@
       "leader_name": "创业黑马",
       "leader_change_pct": 6.9,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -801,7 +801,7 @@
       "leader_name": "倍轻松",
       "leader_change_pct": 4.67,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -815,7 +815,7 @@
       "leader_name": "白云机场",
       "leader_change_pct": 3.21,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -829,7 +829,7 @@
       "leader_name": "佳先股份",
       "leader_change_pct": 4.05,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -843,7 +843,7 @@
       "leader_name": "兰花科创",
       "leader_change_pct": 3.44,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -857,7 +857,7 @@
       "leader_name": "亚联发展",
       "leader_change_pct": 4.22,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -871,7 +871,7 @@
       "leader_name": "法狮龙",
       "leader_change_pct": 9.55,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -885,7 +885,7 @@
       "leader_name": "中信金属",
       "leader_change_pct": 6.18,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -899,7 +899,7 @@
       "leader_name": "拉卡拉",
       "leader_change_pct": 4.44,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -913,7 +913,7 @@
       "leader_name": "工大高科",
       "leader_change_pct": 6.82,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -927,7 +927,7 @@
       "leader_name": "炬申股份",
       "leader_change_pct": 4.28,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -941,7 +941,7 @@
       "leader_name": "*ST国中",
       "leader_change_pct": 9.46,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -955,7 +955,7 @@
       "leader_name": "法尔胜",
       "leader_change_pct": 10.03,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -969,7 +969,7 @@
       "leader_name": "中裕科技",
       "leader_change_pct": 5.22,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -983,7 +983,7 @@
       "leader_name": "国盛证券",
       "leader_change_pct": 3.23,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -997,7 +997,7 @@
       "leader_name": "宁波中百",
       "leader_change_pct": 9.97,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -1011,7 +1011,7 @@
       "leader_name": "润贝航科",
       "leader_change_pct": 3.0,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -1025,7 +1025,7 @@
       "leader_name": "燕京啤酒",
       "leader_change_pct": 8.0,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -1039,7 +1039,7 @@
       "leader_name": "ST金鸿",
       "leader_change_pct": 6.67,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -1053,7 +1053,7 @@
       "leader_name": "峨眉山A",
       "leader_change_pct": 8.13,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -1067,7 +1067,7 @@
       "leader_name": "润达医疗",
       "leader_change_pct": 6.85,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -1081,7 +1081,7 @@
       "leader_name": "川能动力",
       "leader_change_pct": 4.12,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -1095,7 +1095,7 @@
       "leader_name": "*ST香雪",
       "leader_change_pct": 7.62,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -1109,7 +1109,7 @@
       "leader_name": "河钢资源",
       "leader_change_pct": 8.72,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -1123,7 +1123,7 @@
       "leader_name": "*ST中基",
       "leader_change_pct": 3.75,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -1137,7 +1137,7 @@
       "leader_name": "中国平安",
       "leader_change_pct": 0.78,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -1151,7 +1151,7 @@
       "leader_name": "好想你",
       "leader_change_pct": 3.61,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -1165,7 +1165,7 @@
       "leader_name": "广汽集团",
       "leader_change_pct": 4.48,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -1179,7 +1179,7 @@
       "leader_name": "舍得酒业",
       "leader_change_pct": 2.31,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -1193,7 +1193,7 @@
       "leader_name": "申通地铁",
       "leader_change_pct": 3.48,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -1207,7 +1207,7 @@
       "leader_name": "厦门港务",
       "leader_change_pct": 2.37,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -1221,7 +1221,7 @@
       "leader_name": "粤宏远A",
       "leader_change_pct": 9.99,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -1235,7 +1235,7 @@
       "leader_name": "*ST帅电",
       "leader_change_pct": 2.18,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -1249,7 +1249,7 @@
       "leader_name": "民士达",
       "leader_change_pct": 3.37,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     },
     {
       "trade_date": "2026-12-31",
@@ -1263,7 +1263,7 @@
       "leader_name": "瑞丰银行",
       "leader_change_pct": -0.36,
       "source": "AKShare/THS live industry summary",
-      "captured_at": "2027-01-01T03:03:21+08:00"
+      "captured_at": "2027-01-02T03:05:16+08:00"
     }
   ],
   "note": "同花顺实时行业榜备用源；独立展示，不混入申万历史轮动序列。"

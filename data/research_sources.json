@@ -1,6 +1,6 @@
 {
   "trade_date": "2026-12-31",
-  "checked_at": "2027-01-01T03:03:21+08:00",
+  "checked_at": "2027-01-02T03:05:16+08:00",
   "sources": [
     {
       "source": "modi-hu/stock-data sector_daily_quotes",
@@ -35,8 +35,9 @@
     },
     {
       "source": "etf_shares_szse",
-      "status": "failed",
-      "detail": "all SZSE history ranges failed: [{\"start\": \"2026-07-14\", \"end\": \"2026-09-11\", \"error\": \"empty SZSE daily ETF response\"}, {\"start\": \"2026-09-12\", \"end\": \"2026-11-10\", \"error\": \"empty SZSE daily ETF response\"}, {\"start\": \"2026-11-11\", \"end\": \"2026-12-31\", \"error\": \"empty SZSE daily ETF response\"}]; fallback: HTTPSConnectionPool(host='fund.szse.cn', port=443): Max retries exceeded with url: /api/report/ShowReport?SHOWTYPE=xlsx&CATALOGID=1000_lf&TABKEY=tab1&random=0.07610353191740105 (Caused by NewC"
+      "status": "partial",
+      "records": 1073,
+      "detail": "日频历史不可用；仅保留当日份额快照"
     },
     {
       "source": "industry_snapshot_ths",

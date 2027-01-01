@@ -2,10 +2,10 @@
   "schema_version": 1,
   "product": "A-Share Alpha Radar",
   "trade_date": "2026-12-31",
-  "generated_at": "2026-12-31T19:03:20+00:00",
+  "generated_at": "2027-01-01T19:05:16+00:00",
   "data_status": "validated",
   "freshness": {
-    "calendar_age_days": 1,
+    "calendar_age_days": 2,
     "weekday_gap": 1,
     "max_allowed_weekday_gap": 2
   },
